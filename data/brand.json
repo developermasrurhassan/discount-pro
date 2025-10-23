@@ -1,0 +1,579 @@
+[
+    {
+        "_id": "bd001",
+        "brand_name": "Daraz Bangladesh",
+        "rating": 4.5,
+        "description": "Bangladesh's leading online marketplace with millions of products",
+        "brand_logo": "https://images.seeklogo.com/logo-png/42/1/daraz-logo-png_seeklogo-429389.png",
+        "shop_link": "https://www.daraz.com.bd",
+        "category": "E-commerce",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "DARAZ50",
+                "description": "Get 50% discount on first order",
+                "expiry_date": "2024-12-31",
+                "condition": "Minimum purchase ৳500",
+                "coupon_type": "Percentage Discount"
+            },
+            {
+                "coupon_code": "FREESHIP",
+                "description": "Free shipping on all orders",
+                "expiry_date": "2024-11-30",
+                "condition": "Applicable for all products",
+                "coupon_type": "Free Shipping"
+            }
+        ]
+    },
+    {
+        "_id": "bd002",
+        "brand_name": "Foodpanda BD",
+        "rating": 4.3,
+        "description": "Food delivery service with restaurants across Bangladesh",
+        "brand_logo": "https://partners.foodora.com/com/logos/foodpanda_logo_press.png",
+        "shop_link": "https://www.foodpanda.com.bd",
+        "category": "Food Delivery",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "PANDA40",
+                "description": "40% off on food delivery",
+                "expiry_date": "2024-09-30",
+                "condition": "Above ৳300 order",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd003",
+        "brand_name": "Chaldal",
+        "rating": 4.4,
+        "description": "Online grocery shopping with fastest delivery in Bangladesh",
+        "brand_logo": "https://venture.com.bd/wp-content/uploads/2024/09/chaldal.png",
+        "shop_link": "https://chaldal.com",
+        "category": "Grocery",
+        "isSaleOn": false,
+        "coupons": [
+            {
+                "coupon_code": "CHAL100",
+                "description": "৳100 off on groceries",
+                "expiry_date": "2024-08-20",
+                "condition": "Minimum order ৳1000",
+                "coupon_type": "Fixed Amount"
+            }
+        ]
+    },
+    {
+        "_id": "bd004",
+        "brand_name": "Aarong",
+        "rating": 4.7,
+        "description": "Traditional Bangladeshi crafts, clothing, and lifestyle products",
+        "brand_logo": "https://upload.wikimedia.org/wikipedia/commons/2/28/Aarong.png",
+        "shop_link": "https://www.aarong.com",
+        "category": "Fashion & Lifestyle",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "AARONG25",
+                "description": "25% off on all clothing items",
+                "expiry_date": "2024-10-10",
+                "condition": "Valid on all categories",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd005",
+        "brand_name": "Bata Bangladesh",
+        "rating": 4.2,
+        "description": "World's leading footwear brand with stores across Bangladesh",
+        "brand_logo": "https://cdn.freebiesupply.com/logos/large/2x/bata-logo-png-transparent.png",
+        "shop_link": "https://www.bata.com.bd",
+        "category": "Footwear",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "BATA30",
+                "description": "30% off on all footwear",
+                "expiry_date": "2024-09-15",
+                "condition": "Valid on all products",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd006",
+        "brand_name": "Pathao",
+        "rating": 4.1,
+        "description": "Ride sharing, food delivery, and courier services in Bangladesh",
+        "brand_logo": "https://scontent.fdac191-1.fna.fbcdn.net/v/t39.30808-6/395667367_312512011499773_591784999833634537_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=WVngzhyiTxQQ7kNvwHTzTnb&_nc_oc=AdlrgDqEwkORE4AFdaBjYAqDkwa7k1BSZ4j1_5j6qzkQujAwvUGEm9pcX2P5vN9wHIg&_nc_zt=23&_nc_ht=scontent.fdac191-1.fna&_nc_gid=pfySayGMilS8RemeKHcjww&oh=00_AfdtLr9VAUe1xQ18gd1H9mYS231FcU5VLqBDw4IIUWFpww&oe=68F83841",
+        "shop_link": "https://www.pathao.com",
+        "category": "Transport & Delivery",
+        "isSaleOn": false,
+        "coupons": [
+            {
+                "coupon_code": "PATHAO50",
+                "description": "50% off on first ride",
+                "expiry_date": "2024-12-31",
+                "condition": "For new users only",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd007",
+        "brand_name": "Shajgoj",
+        "rating": 4.0,
+        "description": "Online beauty and cosmetics store in Bangladesh",
+        "brand_logo": "https://dailyinqilab.com/mediaStorage/content/images/2024August/1212-20240830194113.jpg",
+        "shop_link": "https://www.shajgoj.com",
+        "category": "Beauty & Cosmetics",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "BEAUTY20",
+                "description": "20% off on beauty products",
+                "expiry_date": "2024-11-05",
+                "condition": "Minimum purchase ৳800",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd008",
+        "brand_name": "Pran",
+        "rating": 4.6,
+        "description": "Largest food processor and agro-based company in Bangladesh",
+        "brand_logo": "https://images.seeklogo.com/logo-png/39/1/pran-logo-png_seeklogo-392860.png",
+        "shop_link": "https://www.pranfoods.net",
+        "category": "Food & Beverages",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "PRAN15",
+                "description": "15% off on all Pran products",
+                "expiry_date": "2024-10-25",
+                "condition": "No minimum purchase",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd009",
+        "brand_name": "Pickaboo",
+        "rating": 4.3,
+        "description": "Leading electronics and gadget online store in Bangladesh",
+        "brand_logo": "https://i0.wp.com/factrepublic.com/wp-content/uploads/2021/05/11.Picaboo.jpg",
+        "shop_link": "https://www.pickaboo.com",
+        "category": "Electronics",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "PICKABOO10",
+                "description": "10% off on all electronics",
+                "expiry_date": "2024-12-15",
+                "condition": "Minimum purchase ৳5000",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd010",
+        "brand_name": "KFC Bangladesh",
+        "rating": 4.4,
+        "description": "International fast food chain with outlets across Bangladesh",
+        "brand_logo": "https://upload.wikimedia.org/wikipedia/sco/thumb/b/bf/KFC_logo.svg/1200px-KFC_logo.svg.png",
+        "shop_link": "https://www.kfc.com.bd",
+        "category": "Fast Food",
+        "isSaleOn": false,
+        "coupons": [
+            {
+                "coupon_code": "KFCBUCKET",
+                "description": "Buy one bucket get one free",
+                "expiry_date": "2024-08-30",
+                "condition": "On chicken buckets only",
+                "coupon_type": "Buy One Get One"
+            }
+        ]
+    },
+    {
+        "_id": "bd011",
+        "brand_name": "Unimart",
+        "rating": 4.2,
+        "description": "Online supermarket with wide range of products",
+        "brand_logo": "https://scontent.fdac191-1.fna.fbcdn.net/v/t39.30808-6/518345431_744900031471628_6788717094422473455_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=dNNVZGALjo0Q7kNvwHVzcQt&_nc_oc=AdmDtiovNC2doxJFZOQXUto568v3_DH0bTgBA-9tO59eJfQL5tABNqxclMIzNTujNNg&_nc_zt=23&_nc_ht=scontent.fdac191-1.fna&_nc_gid=D0m5p4TnSNsxjs31d_2R4Q&oh=00_AffMD4C4KtfqMx8JdYwxh5DCDEmAIR77gYMLs4pCQCnycQ&oe=68F807CA",
+        "shop_link": "https://www.unimart.com",
+        "category": "Grocery",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "UNI200",
+                "description": "৳200 off on first order",
+                "expiry_date": "2024-11-20",
+                "condition": "Minimum order ৳1500",
+                "coupon_type": "Fixed Amount"
+            }
+        ]
+    },
+    {
+        "_id": "bd012",
+        "brand_name": "AjkerDeal",
+        "rating": 4.0,
+        "description": "Daily deals and discount platform in Bangladesh",
+        "brand_logo": "https://static.ajkerdeal.com/images/mobilesite/home-icon/logo.svg",
+        "shop_link": "https://www.ajkerdeal.com",
+        "category": "E-commerce",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "DEAL25",
+                "description": "25% off on all deals",
+                "expiry_date": "2024-10-05",
+                "condition": "Valid today only",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd013",
+        "brand_name": "Rokomari",
+        "rating": 4.5,
+        "description": "Largest online bookstore in Bangladesh",
+        "brand_logo": "https://rokomari.home.blog/wp-content/uploads/2019/05/rokomari-store-logo-coupon-exit.png",
+        "shop_link": "https://www.rokomari.com",
+        "category": "Books & Education",
+        "isSaleOn": false,
+        "coupons": [
+            {
+                "coupon_code": "BOOK50",
+                "description": "৳50 off on all books",
+                "expiry_date": "2024-09-25",
+                "condition": "Minimum purchase ৳500",
+                "coupon_type": "Fixed Amount"
+            }
+        ]
+    },
+    {
+        "_id": "bd014",
+        "brand_name": "Othoba",
+        "rating": 4.1,
+        "description": "Popular e-commerce platform for various products",
+        "brand_logo": "https://www.othoba.com/images/logo.png",
+        "shop_link": "https://www.othoba.com",
+        "category": "E-commerce",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "OTH20",
+                "description": "20% off on electronics",
+                "expiry_date": "2024-08-28",
+                "condition": "Above ৳2000 purchase",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd015",
+        "brand_name": "BD Buys",
+        "rating": 4.0,
+        "description": "Online shopping destination for Bangladeshi products",
+        "brand_logo": "https://www.bdbuys.com/images/logo.png",
+        "shop_link": "https://www.bdbuys.com",
+        "category": "E-commerce",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "BDBUYS15",
+                "description": "15% off on all items",
+                "expiry_date": "2024-10-15",
+                "condition": "No minimum purchase",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd016",
+        "brand_name": "Gadget & Gear",
+        "rating": 4.4,
+        "description": "Premium electronics and gadgets retailer",
+        "brand_logo": "https://www.gadgetandgear.com/themes/default/assets/images/logo.png",
+        "shop_link": "https://www.gadgetandgear.com",
+        "category": "Electronics",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "GADGET500",
+                "description": "৳500 off on gadgets",
+                "expiry_date": "2024-09-10",
+                "condition": "Minimum purchase ৳4000",
+                "coupon_type": "Fixed Amount"
+            }
+        ]
+    },
+    {
+        "_id": "bd017",
+        "brand_name": "ClickBD",
+        "rating": 4.2,
+        "description": "Online shopping platform for various categories",
+        "brand_logo": "https://www.clickbd.com/static/images/logo.png",
+        "shop_link": "https://www.clickbd.com",
+        "category": "E-commerce",
+        "isSaleOn": false,
+        "coupons": [
+            {
+                "coupon_code": "CLICK100",
+                "description": "৳100 off on all orders",
+                "expiry_date": "2024-11-30",
+                "condition": "Minimum order ৳800",
+                "coupon_type": "Fixed Amount"
+            }
+        ]
+    },
+    {
+        "_id": "bd018",
+        "brand_name": "Evaly",
+        "rating": 3.8,
+        "description": "E-commerce platform with various products and services",
+        "brand_logo": "https://evaly.com.bd/static/images/ev-logo.png",
+        "shop_link": "https://evaly.com.bd",
+        "category": "E-commerce",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "EVALY30",
+                "description": "30% off on selected items",
+                "expiry_date": "2024-09-05",
+                "condition": "Limited time offer",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd019",
+        "brand_name": "Samsung Bangladesh",
+        "rating": 4.6,
+        "description": "Global electronics brand with official presence in Bangladesh",
+        "brand_logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg",
+        "shop_link": "https://www.samsung.com/bd",
+        "category": "Electronics",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "SAMSUNG10",
+                "description": "10% off on smartphones",
+                "expiry_date": "2024-10-20",
+                "condition": "On selected models",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd020",
+        "brand_name": "Walton",
+        "rating": 4.3,
+        "description": "Bangladeshi electronics and home appliance manufacturer",
+        "brand_logo": "https://www.waltonbd.com/images/logo.png",
+        "shop_link": "https://www.waltonbd.com",
+        "category": "Electronics",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "WALTON20",
+                "description": "20% off on home appliances",
+                "expiry_date": "2024-09-30",
+                "condition": "Minimum purchase ৳10000",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd021",
+        "brand_name": "Vision Express",
+        "rating": 4.4,
+        "description": "Optical retail chain for eyewear and eye care",
+        "brand_logo": "https://www.visionexpress.com.bd/images/logo.png",
+        "shop_link": "https://www.visionexpress.com.bd",
+        "category": "Healthcare",
+        "isSaleOn": false,
+        "coupons": [
+            {
+                "coupon_code": "VISION25",
+                "description": "25% off on spectacles",
+                "expiry_date": "2024-10-25",
+                "condition": "On frame and lenses",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd022",
+        "brand_name": "Lalbagh",
+        "rating": 4.1,
+        "description": "Frozen foods and kitchen essentials",
+        "brand_logo": "https://www.lalbagh.com.bd/images/logo.png",
+        "shop_link": "https://www.lalbagh.com.bd",
+        "category": "Grocery",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "LALBAGH15",
+                "description": "15% off on frozen foods",
+                "expiry_date": "2024-08-22",
+                "condition": "Minimum order ৳1200",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd023",
+        "brand_name": "Bdshop",
+        "rating": 4.0,
+        "description": "Online shopping platform for various products",
+        "brand_logo": "https://www.bdshop.com/images/logo.png",
+        "shop_link": "https://www.bdshop.com",
+        "category": "E-commerce",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "BDSHOP12",
+                "description": "12% off on all products",
+                "expiry_date": "2024-11-10",
+                "condition": "No conditions",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd024",
+        "brand_name": "ZXY Fashion",
+        "rating": 4.2,
+        "description": "Trendy fashion and clothing brand",
+        "brand_logo": "https://www.zxyfashion.com/images/logo.png",
+        "shop_link": "https://www.zxyfashion.com",
+        "category": "Fashion & Lifestyle",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "ZXY30",
+                "description": "30% off on western wear",
+                "expiry_date": "2024-09-18",
+                "condition": "On selected items",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd025",
+        "brand_name": "Kay Kraft",
+        "rating": 4.3,
+        "description": "Traditional and modern Bangladeshi fashion",
+        "brand_logo": "https://www.kaykraft.com/images/logo.png",
+        "shop_link": "https://www.kaykraft.com",
+        "category": "Fashion & Lifestyle",
+        "isSaleOn": false,
+        "coupons": [
+            {
+                "coupon_code": "KAY20",
+                "description": "20% off on sarees",
+                "expiry_date": "2024-10-08",
+                "condition": "Minimum purchase ৳2500",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd026",
+        "brand_name": "Deshifashion",
+        "rating": 4.1,
+        "description": "Online fashion store for Bangladeshi trends",
+        "brand_logo": "https://www.deshifashion.com/images/logo.png",
+        "shop_link": "https://www.deshifashion.com",
+        "category": "Fashion & Lifestyle",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "DESHI25",
+                "description": "25% off on all dresses",
+                "expiry_date": "2024-09-28",
+                "condition": "New collection only",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd027",
+        "brand_name": "Bdprice",
+        "rating": 4.0,
+        "description": "Price comparison and e-commerce platform",
+        "brand_logo": "https://www.bdprice.com/images/logo.png",
+        "shop_link": "https://www.bdprice.com",
+        "category": "E-commerce",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "BDPRICE10",
+                "description": "10% cashback on orders",
+                "expiry_date": "2024-10-30",
+                "condition": "Minimum order ৳1000",
+                "coupon_type": "Cashback"
+            }
+        ]
+    },
+    {
+        "_id": "bd028",
+        "brand_name": "CellBazaar",
+        "rating": 3.9,
+        "description": "Online marketplace for buying and selling",
+        "brand_logo": "https://www.cellbazaar.com/images/logo.png",
+        "shop_link": "https://www.cellbazaar.com",
+        "category": "E-commerce",
+        "isSaleOn": false,
+        "coupons": [
+            {
+                "coupon_code": "CELL15",
+                "description": "15% off on mobile phones",
+                "expiry_date": "2024-08-25",
+                "condition": "Used phones only",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd029",
+        "brand_name": "Bikroy",
+        "rating": 4.2,
+        "description": "Largest online marketplace in Bangladesh",
+        "brand_logo": "https://www.bikroy.com/front/images/bikroy.svg",
+        "shop_link": "https://www.bikroy.com",
+        "category": "E-commerce",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "BIKROY5",
+                "description": "5% off on featured ads",
+                "expiry_date": "2024-11-15",
+                "condition": "Premium members only",
+                "coupon_type": "Percentage Discount"
+            }
+        ]
+    },
+    {
+        "_id": "bd030",
+        "brand_name": "Sheba.xyz",
+        "rating": 4.3,
+        "description": "Home services and service provider platform",
+        "brand_logo": "https://www.sheba.xyz/static/images/logo.png",
+        "shop_link": "https://www.sheba.xyz",
+        "category": "Services",
+        "isSaleOn": true,
+        "coupons": [
+            {
+                "coupon_code": "SHEBA50",
+                "description": "৳50 off on home services",
+                "expiry_date": "2024-09-12",
+                "condition": "First time users",
+                "coupon_type": "Fixed Amount"
+            }
+        ]
+    }
+]
