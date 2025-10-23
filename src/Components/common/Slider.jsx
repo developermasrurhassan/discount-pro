@@ -9,7 +9,7 @@ const Slider = () => {
     const [brands, setBrands] = useState([]);
 
     useEffect(() => {
-        fetch('/data/brand.json')
+        fetch('/brand.json')
             .then(res => res.json())
             .then(data => setBrands(data))
     }, [])

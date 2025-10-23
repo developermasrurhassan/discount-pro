@@ -33,7 +33,7 @@ const Routes = createBrowserRouter([
         element: <Brands />,
         loader: async () => {
           try {
-            const response = await fetch('/data/brand.json');
+            const response = await fetch('/brand.json');
             if (!response.ok) {
               throw new Error('Failed to fetch data');
             }
@@ -55,7 +55,7 @@ const Routes = createBrowserRouter([
         element: <Coupons />,
         loader: async () => {
           try {
-            const response = await fetch('/data/brand.json');
+            const response = await fetch('/brand.json');
             if (!response.ok) {
               throw new Error('Failed to fetch data');
             }
@@ -73,9 +73,21 @@ const Routes = createBrowserRouter([
       {
         path: "/brand/:id",
         element: <PrivateRoutes><BrandsDetails /></PrivateRoutes>,
+        /*************  ✨ Windsurf Command ⭐  *************/
+        /**
+         * Fetches the brand data from the JSON file and returns the brand object
+         * corresponding to the given id.
+         * If the brand is not found, it throws an error.
+         * If an error occurs while fetching the data, it logs the error and returns
+         * an object with a null brand.
+         *
+         * @param {Object} params - The params object containing the id of the brand to fetch.
+         * @returns {Object} - The object containing the brand data or null if an error occurs.
+         */
+        /*******  4cb48757-3d03-473d-a55d-74390b7525a8  *******/
         loader: async ({ params }) => {
           try {
-            const response = await fetch('/data/brand.json');
+            const response = await fetch('/brand.json');
             const brands = await response.json();
 
             const brand = brands.find(b => b._id === params.id);
@@ -96,7 +108,7 @@ const Routes = createBrowserRouter([
         element: <PrivateRoutes><CouponDetails /></PrivateRoutes>,
         loader: async ({ params }) => {
           try {
-            const response = await fetch('/data/brand.json');
+            const response = await fetch('/brand.json');
             const brands = await response.json();
 
             let foundCoupon = null;
